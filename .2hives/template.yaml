@@ -1,0 +1,7 @@
+slug: blank
+name: Blank
+description: "I know what I want — give me an empty repo with just README.md."
+category: starter
+recommended_agents: []
+icon: file-blank
+order: 0
